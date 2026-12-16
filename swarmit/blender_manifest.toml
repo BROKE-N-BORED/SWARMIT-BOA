@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "swarmit"
+version = "1.0.0"
+name = "SWARMIT"
+tagline = "One lead for every setting Blender has, real workers"
+maintainer = "Joshua Lofland"
+type = "add-on"
+
+tags = ["System"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Write job files and job records to the SWARMIT output folder"

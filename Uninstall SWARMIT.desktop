@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Uninstall SWARMIT
+Comment=Take SWARMIT out of Blender (double-click, no terminal needed)
+Exec=python3 -c "import os,subprocess,sys; d=os.path.dirname(sys.argv[1]) if len(sys.argv)>1 and sys.argv[1] else os.getcwd(); subprocess.call([sys.executable, os.path.join(d, 'installer', 'installer_window.py'), 'uninstall'])" %k
+Icon=edit-delete
+Terminal=false
+Categories=Graphics;
